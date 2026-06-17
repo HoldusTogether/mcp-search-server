@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+*.bak
+test_server.py
+
+test_result.txt

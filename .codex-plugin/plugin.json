@@ -1,0 +1,20 @@
+{
+  "id": "mcp-search-server",
+  "name": "MCP Search Server",
+  "version": "2.1.0",
+  "description": "Self-contained MCP search server supporting Baidu, Bing, DuckDuckGo, Google. No Docker needed.",
+  "mcpServers": {
+    "search-server": {
+      "command": "C:\\Users\\16578\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "args": [
+        "D:\\workSpace\\mcp-search-server\\search_server.py"
+      ],
+      "env": {
+        "SEARCH_ENGINE_BING": "1",
+        "SEARCH_ENGINE_BAIDU": "1",
+        "SEARCH_ENGINE_DUCKDUCKGO": "0",
+        "SEARCH_ENGINE_GOOGLE": "0"
+      }
+    }
+  }
+}
